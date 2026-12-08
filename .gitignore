@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+processed_g10/
+backup_notebook_asli/
+*.zip
+# dataset penuh (terlalu besar), hanya training/testing set resmi yang di-commit
+UNSW-NB15 dataset/CSV Files/*
+!UNSW-NB15 dataset/CSV Files/Training and Testing Sets/
+
+# notebook lama (sudah digabung ke G10_Autoencoder_Full.ipynb)
+G10_Autoencoder_Data_Audit_and_Preprocessing.ipynb
+G10_Autoencoder_Modeling_Evaluation_and_Analysis.ipynb
