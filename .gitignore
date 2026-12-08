@@ -11,3 +11,6 @@ UNSW-NB15 dataset/CSV Files/*
 # notebook lama (sudah digabung ke G10_Autoencoder_Full.ipynb)
 G10_Autoencoder_Data_Audit_and_Preprocessing.ipynb
 G10_Autoencoder_Modeling_Evaluation_and_Analysis.ipynb
+!UNSW-NB15 dataset/CSV Files/NUSW-NB15_features.csv
+!UNSW-NB15 dataset/CSV Files/The UNSW-NB15 description.pdf
+!UNSW-NB15 dataset/CSV Files/UNSW-NB15_LIST_EVENTS.csv
